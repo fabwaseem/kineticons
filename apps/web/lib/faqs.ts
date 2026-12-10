@@ -2,7 +2,7 @@
 export const FAQS: { q: string; a: string }[] = [
   {
     q: "Is Kineticons free to use?",
-    a: "Yes. Kineticons is open source under the MIT licence: use it in personal and commercial work, change it and ship it, with no attribution needed in your product.",
+    a: "Yes. Kineticons is open source under the MIT licence: use it in personal and commercial work, change it and ship it. Many icons are adapted from Lucide (ISC licence) and Feather (MIT licence); their notices ship in every package's LICENSE file, so keep that file with the icons. No on-screen credit is needed.",
   },
   {
     q: "Which frameworks does it support?",

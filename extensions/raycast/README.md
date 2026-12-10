@@ -37,3 +37,5 @@ npm run sync-icons
 ## License
 
 MIT. Kineticons is made by [Waseem Anjum](https://github.com/fabwaseem/kineticons).
+
+Many icons are adapted from [Lucide](https://lucide.dev) (ISC licence), and some of those from [Feather](https://github.com/feathericons/feather) (MIT licence). See the [third-party notices](https://github.com/fabwaseem/kineticons/blob/main/THIRD_PARTY_NOTICES.md).

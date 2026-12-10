@@ -677,9 +677,10 @@ export const motions = {
     slug: "licence",
     title: "Licence",
     group: "Project",
-    description: "Kineticons is free and open source under the MIT licence.",
+    description: "Kineticons is free and open source under the MIT licence, with icons adapted from Lucide and Feather.",
     toc: [
       { id: "mit", title: "MIT licence" },
+      { id: "lucide", title: "Lucide and Feather" },
       { id: "brands", title: "Brand logos" },
     ],
     body: () => (
@@ -689,7 +690,23 @@ export const motions = {
           Kineticons is released under the MIT licence: use it in personal and commercial work, change it and ship it. The full text is in the{" "}
           <a href={`${REPO_URL}/blob/main/LICENSE`}>LICENSE file</a>.
         </p>
-        <Callout>You don’t need to credit Kineticons in your product. A link back is always appreciated.</Callout>
+        <Callout>
+          You don’t need to credit Kineticons on screen in your product. Keep the LICENSE file that ships in every package: it carries the notices
+          below. A link back is always appreciated.
+        </Callout>
+        <H2 id="lucide">Lucide and Feather</H2>
+        <p>
+          Many Kineticons icons are adapted from <a href="https://lucide.dev">Lucide</a>: their shapes were redrawn into the outline, duotone and
+          filled styles and given motion. Those icons stay under{" "}
+          <a href="https://lucide.dev/license">Lucide’s ISC licence</a>. Some of the Lucide icons are in turn derived from{" "}
+          <a href="https://github.com/feathericons/feather">Feather</a> and stay under its MIT licence. Thank you to the Lucide and Feather
+          contributors.
+        </p>
+        <p>
+          Both notices are at the end of the <a href={`${REPO_URL}/blob/main/LICENSE`}>LICENSE file</a> and in every published package.{" "}
+          <a href={`${REPO_URL}/blob/main/THIRD_PARTY_NOTICES.md`}>THIRD_PARTY_NOTICES.md</a> lists each icon adapted from Lucide and the Lucide
+          icon it came from.
+        </p>
         <H2 id="brands">Brand logos</H2>
         <p>
           The Brands category holds the logos of companies, apps and tools. The logos and names are trademarks of their owners: the MIT licence covers

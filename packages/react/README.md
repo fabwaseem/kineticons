@@ -49,4 +49,4 @@ import { bell, mail } from "kineticons/data";
 With React 19 icons render on the server with no client JavaScript; each icon's CSS is hoisted into the head once.
 Only `trigger="loop"` uses the client. Reduced motion keeps every icon still.
 
-MIT licence.
+MIT licence. Many icons are adapted from [Lucide](https://lucide.dev) (ISC licence), some of them from [Feather](https://github.com/feathericons/feather) (MIT licence): see LICENSE and THIRD_PARTY_NOTICES.md in this package.

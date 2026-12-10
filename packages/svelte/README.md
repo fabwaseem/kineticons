@@ -23,4 +23,4 @@ npm install @kineticons/svelte
 Props: `icon` (required), `variant`, `size`, `strokeWidth`, `trigger`, `active`, `loopEvery`, `title`, plus any SVG
 attribute.
 
-MIT licence.
+MIT licence. Many icons are adapted from [Lucide](https://lucide.dev) (ISC licence), some of them from [Feather](https://github.com/feathericons/feather) (MIT licence): see LICENSE and THIRD_PARTY_NOTICES.md in this package.

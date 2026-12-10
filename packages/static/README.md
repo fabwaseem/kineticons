@@ -20,4 +20,4 @@ npm install @kineticons/static
 <img src="https://cdn.jsdelivr.net/npm/@kineticons/static/svg/duotone/bell.svg" alt="" width="24" height="24" />
 ```
 
-MIT licence.
+MIT licence. Many icons are adapted from [Lucide](https://lucide.dev) (ISC licence), some of them from [Feather](https://github.com/feathericons/feather) (MIT licence): see LICENSE and THIRD_PARTY_NOTICES.md in this package.

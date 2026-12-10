@@ -149,3 +149,7 @@ Read [CONTRIBUTING.md](CONTRIBUTING.md) to add or improve an icon.
 ## Licence
 
 [MIT](LICENSE) © Waseem Anjum and Kineticons contributors.
+
+Many icons are adapted from [Lucide](https://lucide.dev) (ISC licence), and some of those from
+[Feather](https://github.com/feathericons/feather) (MIT licence). Their notices are in [LICENSE](LICENSE) and
+[THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md), which also lists every icon adapted from Lucide.

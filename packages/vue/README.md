@@ -28,4 +28,4 @@ icon chosen at runtime, use `KineticIcon` with data from `@kineticons/vue/icons`
 <KineticIcon :icon="bell" variant="duotone" />
 ```
 
-MIT licence.
+MIT licence. Many icons are adapted from [Lucide](https://lucide.dev) (ISC licence), some of them from [Feather](https://github.com/feathericons/feather) (MIT licence): see LICENSE and THIRD_PARTY_NOTICES.md in this package.

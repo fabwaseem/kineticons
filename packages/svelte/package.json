@@ -45,7 +45,8 @@
     "dist",
     "!dist/**/*.test.*",
     "README.md",
-    "LICENSE"
+    "LICENSE",
+    "THIRD_PARTY_NOTICES.md"
   ],
   "scripts": {
     "build": "tsx ../../scripts/build-packages.ts && svelte-package -i src/lib -o dist",

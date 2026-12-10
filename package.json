@@ -16,7 +16,8 @@
     "import-icons": "tsx scripts/import-icons.ts",
     "lint:packages": "pnpm -r --filter \"./packages/**\" lint:package",
     "changeset": "changeset",
-    "release": "pnpm build && node scripts/publish.mjs"
+    "release": "pnpm build && node scripts/publish.mjs",
+    "notices": "tsx scripts/third-party-notices.ts"
   },
   "devDependencies": {
     "@arethetypeswrong/cli": "^0.18.5",

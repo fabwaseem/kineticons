@@ -18,4 +18,4 @@ injectStyles(bell);                                          // the icon's CSS, 
 
 `@kineticons/core/icons` exports every icon by camelCase name and `ICONS`, the whole set.
 
-MIT licence.
+MIT licence. Many icons are adapted from [Lucide](https://lucide.dev) (ISC licence), some of them from [Feather](https://github.com/feathericons/feather) (MIT licence): see LICENSE and THIRD_PARTY_NOTICES.md in this package.
