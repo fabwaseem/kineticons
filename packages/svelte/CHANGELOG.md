@@ -1,5 +1,13 @@
 # @kineticons/svelte
 
+## 0.4.1
+
+### Patch Changes
+
+- [`0b63455`](https://github.com/fabwaseem/kineticons/commit/0b63455aae58ca91c5ea7fc51c098620178cf41e) Thanks [@fabwaseem](https://github.com/fabwaseem)! - Ship the Lucide (ISC) and Feather (MIT) licence notices: they are now at the end of LICENSE, and THIRD_PARTY_NOTICES.md lists every icon adapted from Lucide.
+- Updated dependencies [[`0b63455`](https://github.com/fabwaseem/kineticons/commit/0b63455aae58ca91c5ea7fc51c098620178cf41e)]:
+  - @kineticons/core@0.4.1
+
 ## 0.4.0
 
 ### Minor Changes
